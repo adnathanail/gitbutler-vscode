@@ -11,8 +11,8 @@ runs:
       env:
         # "<version>-<build>". The URL format and checksum come from Homebrew's gitbutler cask
         # (Casks/g/gitbutler.rb).
-        GITBUTLER_VERSION: 0.23.2-3329
-        GITBUTLER_SHA256: f85983085d9a259b0f945356cd7520e60e57b008526498c0cb83f39b3ad82f90
+        GITBUTLER_VERSION: 0.23.6-3406
+        GITBUTLER_SHA256: 956921788189c37c481936bfff6f0e2a32078d63d06acef26622a129ed77c1a0
       run: |
         archive="$RUNNER_TEMP/GitButler.app.tar.gz"
         curl -fsSL -o "$archive" \
